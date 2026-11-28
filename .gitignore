@@ -1,0 +1,6 @@
+# Compiled binaries and build artifacts
+*.o
+*.out
+add/add_model
+add/test_model
+
